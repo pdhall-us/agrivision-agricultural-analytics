@@ -1,0 +1,30 @@
+{
+  "name": "AgriVision - Agricultural Intelligence",
+  "dataColors": ["#244C3B", "#438765", "#C4A467", "#8BB28B", "#A8C69F", "#D8C79E", "#68796A", "#527D80"],
+  "background": "#FFFFFF",
+  "foreground": "#263238",
+  "tableAccent": "#438765",
+  "good": "#438765",
+  "neutral": "#C4A467",
+  "bad": "#B65353",
+  "textClasses": {
+    "callout": {"fontFace": "Segoe UI Semibold", "fontSize": 34, "color": "#244C3B"},
+    "title": {"fontFace": "Segoe UI Semibold", "fontSize": 16, "color": "#244C3B"},
+    "header": {"fontFace": "Segoe UI Semibold", "fontSize": 13, "color": "#263238"},
+    "label": {"fontFace": "Segoe UI Semibold", "fontSize": 11, "color": "#68796A"}
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [{"fontFamily": "Segoe UI Semibold", "fontSize": 16, "fontColor": {"solid": {"color": "#244C3B"}}}],
+        "background": [{"show": true, "color": {"solid": {"color": "#FFFFFF"}}, "transparency": 0}],
+        "border": [{"show": true, "color": {"solid": {"color": "#D7DDD5"}}, "radius": 8}]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{"color": {"solid": {"color": "#F3F5F0"}}, "transparency": 0}]
+      }
+    }
+  }
+}
